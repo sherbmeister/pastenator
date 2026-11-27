@@ -360,7 +360,7 @@ function layout(string $title, string $content): void
             echo '<a href="?a=register">Register</a>';
         }
     }
-    echo '</nav></header><main class="wrap">' . $flash . $content . '</main>' . app_coffee_support_html('Pastenator') . '<footer class="footer"><div class="footer-brand"><img src="assets/logo.svg" alt=""><span>&copy; 2026 ' . APP_NAME . ' v' . APP_VERSION . '</span></div><div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/">mariusserbanica.co.uk</a></div></footer></div><script src="assets/app.js?v=20260810-update-headsup"></script></body></html>';
+    echo '</nav></header><main class="wrap">' . $flash . $content . '</main><footer class="footer"><div class="footer-brand"><img src="assets/logo.svg" alt=""><span>&copy; 2026 ' . APP_NAME . ' v' . APP_VERSION . '</span></div><div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/">mariusserbanica.co.uk</a></div>' . app_coffee_support_html('Pastenator') . '</footer></div><script src="assets/app.js?v=20260810-update-headsup"></script></body></html>';
 }
 
 function setup(): void
