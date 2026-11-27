@@ -345,7 +345,7 @@ function layout(string $title, string $content): void
     $theme = ($_COOKIE['theme'] ?? '') === 'dark' ? 'dark' : 'light';
     $themeLabel = $theme === 'dark' ? 'Light mode' : 'Dark mode';
     echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">';
-    echo '<title>' . h($title) . ' - ' . APP_NAME . '</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=20260809-mobile2"><link rel="stylesheet" href="assets/support.css?v=20261127-inline4"></head><body data-theme="' . h($theme) . '" data-signed-in="' . ($user ? '1' : '0') . '">';
+    echo '<title>' . h($title) . ' - ' . APP_NAME . '</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=20260809-mobile2"><link rel="stylesheet" href="assets/support.css?v=20261127-below5"></head><body data-theme="' . h($theme) . '" data-signed-in="' . ($user ? '1' : '0') . '">';
     echo '<div class="shell"><header class="topbar"><a class="brand" href="?"><img src="assets/logo.svg" alt=""><span>' . APP_NAME . '</span></a><nav class="nav">';
     echo '<a href="?a=new">New paste</a><a href="?a=archive">Archive</a><a href="?a=theme" data-theme-toggle>' . h($themeLabel) . '</a>';
     if ($user) {
@@ -360,7 +360,7 @@ function layout(string $title, string $content): void
             echo '<a href="?a=register">Register</a>';
         }
     }
-    echo '</nav></header><main class="wrap">' . $flash . $content . '</main><footer class="footer"><div class="footer-brand"><img src="assets/logo.svg" alt=""><span>&copy; 2026 ' . APP_NAME . ' v' . APP_VERSION . '</span></div><div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/">mariusserbanica.co.uk</a><span aria-hidden="true">&middot;</span>' . app_coffee_support_html('Pastenator') . '</div></footer></div><script src="assets/app.js?v=20260810-update-headsup"></script></body></html>';
+    echo '</nav></header><main class="wrap">' . $flash . $content . '</main><footer class="footer"><div class="footer-brand"><img src="assets/logo.svg" alt=""><span>&copy; 2026 ' . APP_NAME . ' v' . APP_VERSION . '</span></div><div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/">mariusserbanica.co.uk</a></div><div class="app-coffee-footer-line">' . app_coffee_support_html('Pastenator') . '</div></footer></div><script src="assets/app.js?v=20260810-update-headsup"></script></body></html>';
 }
 
 function setup(): void
